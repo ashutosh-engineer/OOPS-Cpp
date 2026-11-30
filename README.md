@@ -114,16 +114,14 @@ This repository tracks my understanding and practice of Object-Oriented Programm
 
 ## Status Summary
 
-- The planned C++ OOP syllabus is complete.
+- Focus on Cocept clarity and Practica No collecting more cocepts at surface.
 - The repository now focuses on understanding and practical revision.
-- The next step is the Parking Lot Management System.
-
-## Next Project
 
 ### Parking Lot Management System
 - Apply OOP concepts to a practical system.
 - Design vehicles, parking spots, floors, tickets, payments, and entry/exit flow.
 - Build the project incrementally after the syllabus review.
+- Project folder: [ParkingLot](./Parking_lot_Management_System/)
 
 ## Note
 
